@@ -11,6 +11,7 @@
     "dev:backend": "npm run dev --workspace backend",
     "build": "npm run build --workspace frontend && npm run build --workspace backend",
     "typecheck": "npm run typecheck --workspace frontend && npm run typecheck --workspace backend",
+    "test:auth": "npm run build --workspace backend && node --test tests/authentication/auth-cookie.test.mjs",
     "test:payments": "npm run build --workspace backend && node --test tests/payments/paystack.test.mjs",
     "test:e2e": "npm run build && node tests/e2e/shopsmart.selenium.mjs"
   },
