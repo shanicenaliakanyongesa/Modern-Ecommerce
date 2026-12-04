@@ -4,7 +4,11 @@ ShopSmart is a full-stack e-commerce monorepo. The frontend is a React and
 TypeScript single-page application served by Vite. The backend is a TypeScript
 Express REST API, with MongoDB persistence managed by Mongoose. Selenium
 automation covers the main customer and admin workflows.
+Access it below:
+
 Link:https://shopsmart-pink.vercel.app/
+
+
 <img width="1869" height="826" alt="image" src="https://github.com/user-attachments/assets/1fe0dbab-fa3b-4ff5-a3f8-65f47d9a8c44" />
 
 
