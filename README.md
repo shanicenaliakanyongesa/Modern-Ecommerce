@@ -1,4 +1,4 @@
-# ShopSmart
+# ShopSmart Shopping Platform
 
 ShopSmart is a full-stack e-commerce monorepo. The frontend is a React and
 TypeScript single-page application served by Vite. The backend is a TypeScript
