@@ -216,3 +216,4 @@ By default, the browser suite uses `http://localhost:5173` and the API at
 `http://localhost:5000/api`. Override these with `SELENIUM_BASE_URL` and
 `SELENIUM_API_URL` if the development servers use different addresses. Set
 `SELENIUM_HEADLESS=false` to display the Chrome browser during a run.
+# Modern-Ecommerce
